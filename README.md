@@ -1,4 +1,4 @@
-# Xin chào, mình là Việt Hoàng! 👋
+# Xin chào, mình là Hoàng Quốc Việt! 👋
 
 Sinh viên năm nhất ngành Công nghệ thông tin – Trường Đại học Giao thông Vận tải (UTC).
 
